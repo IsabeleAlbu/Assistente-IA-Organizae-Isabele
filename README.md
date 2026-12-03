@@ -14,35 +14,33 @@ Desenvolver um assistente virtual capaz de auxiliar na organização da rotina d
 
 ## Público-alvo
 
-- Estudantes;
-- Universitários;
-- Trabalhadores;
-- Pessoas que desejam melhorar sua organização pessoal.
+Estudantes;
+Trabalhadores;Pessoas que desejam melhorar sua organização pessoal.
 
 ## Funcionalidades previstas
 
-- Cadastro de tarefas diárias;
-- Organização de atividades por horário;
-- Definição de prioridades;
-- Registro de compromissos;
-- Acompanhamento de tarefas concluídas e pendentes;
-- Visualização do planejamento diário;
-- Chatbot para auxiliar na organização da rotina.
+Cadastro de tarefas diárias;
+Organização de atividades por horário;
+Definição de prioridades;
+Registro de compromissos;
+Acompanhamento de tarefas concluídas e pendentes;
+Visualização do planejamento diário;
+Chatbot para auxiliar na organização da rotina.
 
 ## Tecnologias previstas
 
 As tecnologias serão definidas durante o desenvolvimento do projeto. Inicialmente, considera-se a utilização de:
 
-- HTML;
-- CSS;
-- JavaScript;
-- Python;
-- Flask;
-- SQLite.
+HTML;
+CSS;
+JavaScript;
+Python;
+Flask;
+SQLite.
 
 ## Responsável pelo projeto
 
-Isabele Albuquerque.
+Isabele Albuquerque Pinheiro.
 
 ## Status do projeto
 

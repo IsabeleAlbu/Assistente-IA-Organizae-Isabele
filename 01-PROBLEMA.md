@@ -10,7 +10,7 @@ Isabele Albuquerque Pinheiro
 O Organizaê será utilizado no cotidiano das pessoas como uma ferramenta digital para auxiliar no planejamento e na organização das atividades diárias. O assistente permitirá organizar tarefas, definir horários, estabelecer prioridades e acompanhar as atividades que precisam ser realizadas ao longo do dia.
 
 ## Público-alvo
-Estudantes, universitários, trabalhadores e pessoas que desejam melhorar a organização de sua rotina e ter maior controle sobre suas atividades diárias.
+Pessoas que desejam melhorar a organização de sua rotina e ter maior controle sobre suas atividades diárias.
 
 ## Necessidade
 Muitas pessoas enfrentam dificuldades para organizar suas tarefas, lembrar de compromissos, cumprir prazos e definir quais atividades devem ser realizadas primeiro. Dessa forma, surge a necessidade de uma ferramenta prática que reúna as atividades do dia em um só lugar e facilite o planejamento da rotina.
