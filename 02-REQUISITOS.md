@@ -9,20 +9,21 @@ O público-alvo inclui qualquer pessoa que deseja melhorar a organização da su
 
 ## Requisitos funcionais
 
-RF01 – Permitir o cadastro de tarefas.
-RF02 – Permitir adicionar datas, horários e duração estimada às atividades.
-RF03 – Permitir definir prioridades para as tarefas.
-RF04 – Permitir editar tarefas cadastradas.
-RF05 – Permitir excluir tarefas cadastradas, com confirmação antes da exclusão.
-RF06 – Permitir marcar tarefas como concluídas.
-RF07 – Exibir tarefas pendentes e concluídas.
-RF08 – Apresentar um planejamento diário das atividades.
-RF09 – Permitir interação com o assistente por meio de um chatbot.
-RF10 – Interpretar mensagens enviadas pelo usuário com informações sobre suas atividades.
-RF11 – Organizar automaticamente as tarefas em uma programação diária, considerando horários disponíveis, duração e prioridades.
-RF12 – Permitir ajustar a programação sugerida, incluindo horário, data, duração e prioridade das atividades.
-RF13 – Permitir que o usuário informe sua disponibilidade diária e seus horários ocupados.
-RF14 – Permitir alternar entre o modo claro e o modo escuro da interface.
+RF01 – Permitir o cadastro de novas tarefas (título e descrição).
+RF02 – Permitir associar data, horário e duração estimada às tarefas.
+RF03 – Permitir atribuir níveis de prioridade às tarefas (ex.: baixa, média, alta).
+RF04 – Permitir editar os dados das tarefas cadastradas.
+RF05 – Permitir excluir tarefas cadastradas, exibindo uma mensagem de confirmação antes da remoção definitiva.
+RF06 – Permitir marcar e desmarcar tarefas como concluídas.
+RF07 – Exibir listas separadas ou filtráveis de tarefas pendentes e concluídas.
+RF08 – Exibir uma visualização consolidada do planejamento diário das atividades.
+RF09 – Permitir a interação do usuário com o assistente por meio de uma interface de chatbot.
+RF10 – Interpretar mensagens em linguagem natural enviadas no chatbot para extrair informações de atividades (como nome, data, horário e duração).
+RF11 – Gerar automaticamente uma sugestão de programação diária, alocando as tarefas conforme os horários disponíveis, duração estimada e prioridades.
+RF12 – Permitir que o usuário aceite, recuse ou ajuste manualmente a programação sugerida pelo assistente.
+RF13 – Permitir que o usuário configure sua disponibilidade diária e registre blocos de horários ocupados.
+RF14 – Permitir alternar entre os temas claro e escuro da interface.
+
 
 ## Regras de organização
 
@@ -34,15 +35,15 @@ Tarefas sem horário definido poderão ser organizadas em horários disponíveis
 
 ## Requisitos não funcionais
 
-RNF01 – Apresentar uma interface simples, intuitiva e agradável.
-RNF02 – Possuir design responsivo, adaptável a diferentes dispositivos.
-RNF03 – Armazenar as tarefas de maneira organizada.
-RNF04 – Apresentar respostas claras e compreensíveis.
+RNF01 – Apresentar uma interface simples, intuitiva e de fácil aprendizado.
+RNF02 – Possuir design responsivo, mantendo a interface funcional em celulares, tablets e computadores.
+RNF03 – Garantir o armazenamento seguro e persistente das tarefas, evitando perda de dados entre sessões.
+RNF04 – Apresentar respostas e mensagens do assistente em linguagem clara, objetiva e compreensível.
 RNF05 – Utilizar uma identidade visual consistente, com paleta baseada nos conceitos de acolhimento e criatividade.
-RNF06 – Garantir contraste adequado entre textos e fundos, conforme padrões de acessibilidade.
+RNF06 – Garantir contraste adequado entre textos e fundos, conforme padrões de acessibilidade (WCAG).
 RNF07 – Permitir navegação acessível por teclado e com fácil utilização.
-RNF08 – Garantir uma boa experiência visual tanto no modo claro quanto no modo escuro.
-RNF09 – Manter a interface funcional em celulares, tablets e computadores.
+RNF08 – Garantir legibilidade e boa experiência visual tanto no modo claro quanto no modo escuro.
+RNF09 – Responder às interações e mensagens do chatbot em tempo hábil, garantindo fluidez no uso.
 
 ## Prioridades — MoSCoW
 

@@ -14,8 +14,7 @@ Desenvolver um assistente virtual capaz de auxiliar na organização da rotina d
 
 ## Público-alvo
 
-Estudantes;
-Trabalhadores;Pessoas que desejam melhorar sua organização pessoal.
+Pessoas que desejam melhorar sua organização pessoal.
 
 ## Funcionalidades previstas
 
